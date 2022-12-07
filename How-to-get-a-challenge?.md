@@ -24,7 +24,6 @@ For your first challenge you’ll need to follow the flow below:
 
 ## Demo
 
-
 https://user-images.githubusercontent.com/25153766/206212674-b3707c9a-c539-4e6e-9404-bbdb60b7711a.mp4
 
 
