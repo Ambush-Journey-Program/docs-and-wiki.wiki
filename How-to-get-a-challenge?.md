@@ -1,5 +1,3 @@
-# How to get a challenge?
-
 Frontend mentor is a website that provides a bunch of Frontend challenges. We’re using it to provide us with the assets needed to apply our own challenges.
 
 > ⚠️ You’ll always follow the description from **GitHub**, and never from **Frontend Mentor**.
