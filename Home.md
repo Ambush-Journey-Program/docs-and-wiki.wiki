@@ -1,4 +1,6 @@
-Welcome to the docs-and-wiki wiki!
+# Ambush Journey
+
+All the information that you need to go through the Journey Program.
 
 
 ## Index
