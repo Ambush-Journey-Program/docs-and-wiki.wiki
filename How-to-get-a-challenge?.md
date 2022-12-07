@@ -19,7 +19,7 @@ For your first challenge you’ll need to follow the flow below:
 4. Read the `README.md` file from the GitHub repository just cloned, there is all the information that you need to start your challenge
     1. In the **Assets** section, you’ll be redirected to the Frontend Mentor website
     2. Use your Frontend Mentor credentials to access it
-    3. Then you will download the assets ([You're accessing Frontend Mentor only for Assets purpose](https://www.notion.so/How-to-get-a-challenge-e85ace99d28c410b8d1a1579e99fb63a)s)
+    3. Then you will download the assets (You're accessing Frontend Mentor only for Assets purposes)
 5. Clone it and have fun 😄
 
 ## Demo
